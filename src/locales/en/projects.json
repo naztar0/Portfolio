@@ -29,18 +29,6 @@
       "fontSizePx": 20
     },
     {
-      "name": "ChatGPT Tweaker",
-      "title": "ChatGPT Tweaker",
-      "logo": "/projects/logo/chatgpt-tweaker.webp",
-      "demo": "https://chromewebstore.google.com/detail/chatgpt-tweaker/phpmlpendadbdhafcmkpllfjilidmfgk",
-      "source": "https://github.com/naztar0/chatgpt-tweaker",
-      "promo": ["y/iIoYwHcJmRs", "/projects/promo/chatgpt-tweaker/1.webp", "/projects/promo/chatgpt-tweaker/2.webp", "/projects/promo/chatgpt-tweaker/3.webp"],
-      "tags": ["browser-extension"],
-      "stack": ["TypeScript", "Python", "Redis", "fastapi", "curl_cffi", "uhtml", "SvelteKit"],
-      "description": "A cross-browser extension that fixes what OpenAI didn't bother to. It unlocks missing features on the ChatGPT website: regenerating image responses, editing messages with attachments, temporary chats for custom GPTs, viewing hidden image-generation prompts, and more. Built with a mix of standard Chrome APIs and controlled use of the Debugger interface to patch original scripts.",
-      "fontSizePx": 18
-    },
-    {
       "name": "Emugram",
       "title": "Emugram",
       "logo": "/projects/logo/emugram.webp",
@@ -51,6 +39,30 @@
       "stack": ["C#", "UWP", "TDLib", "LibVLC", "WebRTC", "ffmpeg"],
       "description": "Telegram client based on Unigram, a second official desktop client for Windows only. It sliiightly violates ToS and can emulate any device for Web Apps, emulate voice and video messages (upload from file and edit them), and has no limit on the number of accounts.",
       "fontSizePx": 21
+    },
+    {
+      "name": "Stickers Bot",
+      "title": "Stickers Search Bot",
+      "logo": "/projects/logo/stickers-search-bot.webp",
+      "demo": "https://t.me/StickRobot",
+      "source": "",
+      "promo": ["y/LPqhWyxTbek"],
+      "tags": ["telegram-bot"],
+      "stack": ["Python", "Aiogram", "MySQL"],
+      "description": "A bot for searching stickers among specified packs using keywords or emojis. The search operates in inline mode. In the bot, you can configure which keywords or emojis correspond to specific stickers in its packs.",
+      "fontSizePx": 27
+    },
+    {
+      "name": "Audio Splitter",
+      "title": "Audio Splitter",
+      "logo": "/projects/logo/audio-splitter-bot.webp",
+      "demo": "https://t.me/AudioSplitterRobot",
+      "source": "https://github.com/naztar0/AudioSplitterBot",
+      "promo": ["y/Idi2bWujixU"],
+      "tags": ["telegram-bot"],
+      "stack": ["Python", "Aiogram", "PostgreSQL", "FFmpeg"],
+      "description": "A bot for separating songs into components such as vocals, instrumental, guitar, or bass. Built using the lalal.ai public API.",
+      "fontSizePx": 32
     },
     {
       "name": "Truster",
@@ -125,30 +137,6 @@
       "fontSizePx": 21
     },
     {
-      "name": "Stickers Bot",
-      "title": "Stickers Search Bot",
-      "logo": "/projects/logo/stickers-search-bot.webp",
-      "demo": "https://t.me/StickRobot",
-      "source": "",
-      "promo": ["y/LPqhWyxTbek"],
-      "tags": ["telegram-bot"],
-      "stack": ["Python", "Aiogram", "MySQL"],
-      "description": "A bot for searching stickers among specified packs using keywords or emojis. The search operates in inline mode. In the bot, you can configure which keywords or emojis correspond to specific stickers in its packs.",
-      "fontSizePx": 27
-    },
-    {
-      "name": "Audio Splitter",
-      "title": "Audio Splitter",
-      "logo": "/projects/logo/audio-splitter-bot.webp",
-      "demo": "https://t.me/AudioSplitterRobot",
-      "source": "https://github.com/naztar0/AudioSplitterBot",
-      "promo": ["y/Idi2bWujixU"],
-      "tags": ["telegram-bot"],
-      "stack": ["Python", "Aiogram", "PostgreSQL", "FFmpeg"],
-      "description": "A bot for separating songs into components such as vocals, instrumental, guitar, or bass. Built using the lalal.ai public API.",
-      "fontSizePx": 32
-    },
-    {
       "name": "E-Shop Bot",
       "title": "E-Commerce Bot",
       "logo": "/projects/logo/e-shop-bot.webp",
@@ -159,6 +147,18 @@
       "stack": ["Python", "Django", "PyTelegramBotAPI", "PostgreSQL", "WayForPay API", "Portmone API"],
       "description": "A bot functioning as an online store for selling products. It features convenient navigation through the entire product range, collects shipping information, and enables instant payment for purchases.",
       "fontSizePx": 26
+    },
+    {
+      "name": "ChatGPT Tweaker",
+      "title": "ChatGPT Tweaker",
+      "logo": "/projects/logo/chatgpt-tweaker.webp",
+      "demo": "",
+      "source": "https://github.com/naztar0/chatgpt-tweaker",
+      "promo": ["y/iIoYwHcJmRs", "/projects/promo/chatgpt-tweaker/1.webp", "/projects/promo/chatgpt-tweaker/2.webp", "/projects/promo/chatgpt-tweaker/3.webp"],
+      "tags": ["browser-extension"],
+      "stack": ["TypeScript", "Python", "Redis", "fastapi", "curl_cffi", "uhtml", "SvelteKit"],
+      "description": "A cross-browser extension that fixes what OpenAI didn't bother to. It unlocks missing features on the ChatGPT website: regenerating image responses, editing messages with attachments, temporary chats for custom GPTs, viewing hidden image-generation prompts, and more. Built with a mix of standard Chrome APIs and controlled use of the Debugger interface to patch original scripts.",
+      "fontSizePx": 18
     },
     {
       "name": "Patreon Themes",
