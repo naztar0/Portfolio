@@ -1,4 +1,3 @@
-import 'solid-devtools';
 import { lazy } from 'solid-js';
 import { Router, Route } from '@solidjs/router';
 import { StoreProvider } from '@/store/contextProvider';

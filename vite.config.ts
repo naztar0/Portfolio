@@ -1,15 +1,14 @@
 import { defineConfig } from 'vite'
 import solid from 'vite-plugin-solid'
 import solidSvg from 'vite-plugin-solid-svg'
-import devtools from 'solid-devtools/vite'
-import { join } from 'path'
+import { join } from 'node:path'
 
 export default defineConfig({
-  plugins: [solid(), solidSvg(), devtools()],
+  plugins: [solid(), solidSvg()],
   base: '/',
   resolve: {
     alias: {
-      '@': join(__dirname, 'src'),
+      '@': join(import.meta.dirname, 'src'),
     }
   }
 })
